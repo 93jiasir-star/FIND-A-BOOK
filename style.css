@@ -118,6 +118,7 @@ footer span { color:var(--green); font:500 11px 'Noto Serif SC',serif; letter-sp
     -webkit-text-size-adjust:100%;
   }
   .app-shell, .search-box { max-width:100%; min-width:0; }
+  html, body, .app-shell { touch-action: manipulation; touch-action: pan-y pinch-zoom; }
   .search-box input { width:0; min-width:0; font-size:16px; }
   .search-box > button[type="submit"] { flex:none; }
   .recent-searches, .results { max-width:100%; min-width:0; }
