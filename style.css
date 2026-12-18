@@ -130,5 +130,5 @@ footer span { color:var(--green); font:500 11px 'Noto Serif SC',serif; letter-sp
    without pinning it over long results or changing browser/desktop layout. */
 @media (display-mode: standalone) and (pointer: coarse) and (max-width: 559px) {
   body { display: flex; flex-direction: column; }
-  body > footer { margin-top: auto; flex-shrink: 0; }
+  body > footer { margin: auto 24px 0; flex-shrink: 0; }
 }
