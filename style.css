@@ -104,3 +104,23 @@ footer span { color:var(--green); font:500 11px 'Noto Serif SC',serif; letter-sp
   .platform-meta { font-size:13px; }
   footer { width:min(100% - 96px,1280px); margin:0 auto; }
 }
+
+/* Keep iPhone search focus at the normal viewport scale. */
+@media (max-width:779px), (max-width:950px) and (hover:none) and (pointer:coarse) {
+  html, body {
+    width:100%;
+    max-width:100%;
+    height:auto;
+    overflow-x:hidden;
+    overflow-x:clip;
+    overflow-y:visible;
+    overscroll-behavior-x:none;
+    -webkit-text-size-adjust:100%;
+  }
+  .app-shell, .search-box { max-width:100%; min-width:0; }
+  .search-box input { width:0; min-width:0; font-size:16px; }
+  .search-box > button[type="submit"] { flex:none; }
+  .recent-searches, .results { max-width:100%; min-width:0; }
+  .platform-label { flex-wrap:wrap; white-space:normal; }
+  .platform-card > span:last-child { min-width:0; overflow-wrap:anywhere; }
+}
